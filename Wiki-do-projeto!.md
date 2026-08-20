@@ -42,6 +42,7 @@ codefactory-task-manager/
 ├── .gitignore                 # Arquivos ignorados pelo Git
 ├── LICENSE                    # Licença MIT
 └── README.md                  # Apresentação do projeto
+´´´
 
 **4. Como Executar a Aplicação**
 Você pode executar este projeto de duas maneiras:
