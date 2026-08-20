@@ -48,7 +48,7 @@ codefactory-task-manager/
 Você pode executar este projeto de duas maneiras:
 
 _Opção A: Diretamente no Navegador (Sem Docker)_
-Clone o repositório:
+```text Clone o repositório:
 
 Bash
 git clone [https://github.com/SEU-USUARIO/codefactory-task-manager.git](https://github.com/SEU-USUARIO/codefactory-task-manager.git)
@@ -57,9 +57,10 @@ Acesse a pasta do projeto:
 Bash
 cd codefactory-task-manager
 Abra o arquivo index.html em qualquer navegador web.
+```
 
 _Opção B: Utilizando Docker (Recomendado)_
-Certifique-se de ter o Docker Desktop instalado e rodando na sua máquina.
+```text Certifique-se de ter o Docker Desktop instalado e rodando na sua máquina.
 
 Construa a imagem Docker:
 
@@ -73,6 +74,7 @@ Acesse no seu navegador:
 
 Plaintext
 http://localhost:8080
+```
 
 **5. Fluxo de Trabalho e DevOps**
 Modelo de Branches
