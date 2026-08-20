@@ -96,8 +96,8 @@ A sintaxe correta do código JavaScript (node --check).
 6. Contribuidores
 Trabalho desenvolvido colaborativamente por:
 
-Integrante 1: Interface (HTML/CSS) e estrutura base (Andrey).
+Andrey Gabriel: Interface (HTML/CSS) e estrutura base.
 
-Integrante 2: Funcionalidades e LocalStorage (JS)(Kauã).
+Kaua Dias: Funcionalidades e LocalStorage (JS).
 
-Integrante 3: Infraestrutura, Docker e GitHub Actions  (Christian).
+Christian Felipe: Infraestrutura, Docker e GitHub Actions.
